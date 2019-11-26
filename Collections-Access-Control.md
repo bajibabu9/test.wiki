@@ -39,7 +39,17 @@ You can add a row in CSV file with `@access_mode`
 token
 Singapore
 USA
+
 ```
 
 ### How to change access_mode of a collection.
-#### 1. public to private or public to share_with_group
+#### public to private or public to share_with_group
+This operation is not permitted. We can't update the access_mode once it's set to public
+
+#### Allowed operations
+1. `share_with_group` to `private`
+2. `share_with_group` to `public`
+3. `private` to `share_with_group`
+4. `private` to `public`
+
+API: https://preview.nferx.com/api/update_collection_info?id=user-my-visited-countries&access_mode=private
